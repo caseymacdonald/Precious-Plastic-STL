@@ -1,0 +1,27 @@
+{
+  "files": {
+    "main.css": "/Precious-Plastic-STL/static/css/main.56b64aba.css",
+    "main.js": "/Precious-Plastic-STL/static/js/main.78b177af.js",
+    "static/media/turtle.png": "/Precious-Plastic-STL/static/media/turtle.9d68e91159e4d0525c64.png",
+    "static/media/recycleBackground.png": "/Precious-Plastic-STL/static/media/recycleBackground.3d553725eb604b9b9fec.png",
+    "static/media/ourSolution-img.jpg": "/Precious-Plastic-STL/static/media/ourSolution-img.54f8cb919445e13b944d.jpg",
+    "static/media/Precious-Plastic-Logo.png": "/Precious-Plastic-STL/static/media/Precious-Plastic-Logo.d349afcb074924b2a28d.png",
+    "static/media/collect2.png": "/Precious-Plastic-STL/static/media/collect2.e093710288bc6d9ed29d.png",
+    "static/media/community2.png": "/Precious-Plastic-STL/static/media/community2.94d96b48d174effb5149.png",
+    "static/media/recycle2.png": "/Precious-Plastic-STL/static/media/recycle2.036ad0730caf7df37baa.png",
+    "static/media/clean.mp4": "/Precious-Plastic-STL/static/media/clean.17cc16c3f5cd69f09c5c.mp4",
+    "static/media/transform2.png": "/Precious-Plastic-STL/static/media/transform2.8b50cee2fa9f6c7fac04.png",
+    "static/media/join2.png": "/Precious-Plastic-STL/static/media/join2.b0d58e2cbac7409e8d91.png",
+    "static/media/recycle-main.jpeg": "/Precious-Plastic-STL/static/media/recycle-main.ffaedc6067ee6186059f.jpeg",
+    "static/media/inject.mp4": "/Precious-Plastic-STL/static/media/inject.48de0d7a7108938dd8e2.mp4",
+    "static/media/shred.mp4": "/Precious-Plastic-STL/static/media/shred.7078aa09a6d4efa20698.mp4",
+    "static/media/dirty_bottle.png": "/Precious-Plastic-STL/static/media/dirty_bottle.e92bb51dbcbe0a3d2f2b.png",
+    "index.html": "/Precious-Plastic-STL/index.html",
+    "main.56b64aba.css.map": "/Precious-Plastic-STL/static/css/main.56b64aba.css.map",
+    "main.78b177af.js.map": "/Precious-Plastic-STL/static/js/main.78b177af.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.56b64aba.css",
+    "static/js/main.78b177af.js"
+  ]
+}
